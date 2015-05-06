@@ -19,25 +19,28 @@ Draws everything currently visible (player, tiles, enemies, images, hovered obje
 Checks if the mouse position is over an object. 
 
 ## goToMainMenu(){}
-Adds buttons and images to main menu. 
+Adds buttons and images to main menu, and sets menu_Id = 0, which means the render draws the main menu. 
 
 ## goToGame(){}
 Adds buttons (inventory, map, menu) and sets menu_Id = 2, which means that the player is in game. 
 
 ## main(){}
-
+Initializes the AppGameContainer. 
 
 ## mouseMoved(){}
-
+Saves the position of the mouse. 
 
 ## mousePressed(){}
-
+Checks for a variety of different click-able objects, under the mouse position, when the mouse is clicked. If an object is found, it takes actions accordingly. 
 
 ## buttonClicked(){}
-
+Is called when the user clicks on a button. Effect varies accordingly. 
 
 ## keyPressed(){}
-
+Is called when the user press one of several keys: 
+c : open character sheet
+i : open inventory
+esc : go to menu
 
 ## changeMap(){}
 This method creates a new GameLevel (on top of the old one), adds the player the new level (center position rounded down) and creates enemies, with the createEnemies() method. 
