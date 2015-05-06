@@ -1,0 +1,3 @@
+# Known Issues
+
+## Enemy stuck
