@@ -6,7 +6,7 @@ On the rest of the wiki you can find short descriptions of our classes and their
 
 ### Original Features: 
 * Different classes (warrior, rogue, sorcerer)
-* The ability to acquire items  
+* The ability to acquire and sell items  
 * Learn spells
 * interact with NPCs
 * Defeat enemies
