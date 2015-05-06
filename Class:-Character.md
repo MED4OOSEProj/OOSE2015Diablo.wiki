@@ -1,7 +1,7 @@
 Character.java
 
 ## kill(){}
-Kills a character, leaving an immovable object in it's place. 
+Kills a character, leaving an immovable object in its place. 
 
 ## setAction(){}
 Sets a characters action if the character is not already doing that action. 
