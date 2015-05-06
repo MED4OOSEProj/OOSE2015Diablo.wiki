@@ -1,7 +1,7 @@
 Welcome to the OOSE2015Diablo wiki!
 
 We (Johannes Hartby and Anders Damkjær Nielsen) have attempted to recreate parts of Diablo (1), the action roleplaying hack and slash game. Below is a list of features in the original game, and following is a list of the features we sought to implement (and implemented). 
-The features not fully implemented might have been so, had we been three people throughout the project. Our third man left before the work got started for real (look at the graphs). 
+The features not fully implemented might have been so, had we been three people throughout the project. Our third man left before the work got started for real. 
 
 ### Original Features: 
 * Different classes (warrior, rogue, sorcerer)
