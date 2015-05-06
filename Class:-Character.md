@@ -24,9 +24,6 @@ Calculates the "camera" or screen position to make it follow the player.
 ## moveTo(){}
 Moves the character along the decided path, unless impossible: choose new path. 
 
-## isThereAPathTo(){}
-Checks if there is a path to selected target. 
-
 ## getCurrentAnimation(){}
 Sets the correct animation to a characters current action. 
  
