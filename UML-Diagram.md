@@ -10,7 +10,7 @@ Add Jewelry (placed similarly to Weapon and Armor)
 * int attribute_damage_reduction; 
 * int attribute_location;
 
-Also add MapBlock also connect to GameLevel
+Add MapBlock and connect to GameLevel
 * Random rnd = new Random();
 * boolean topLeft = rnd.nextBoolean(); 
 * boolean topRight = rnd.nextBoolean();
