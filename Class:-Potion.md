@@ -1,4 +1,4 @@
-Potion.java extends Item
+The Potion class calls generatePotion upon creation. 
 
 
 ## generatePotion(){}
