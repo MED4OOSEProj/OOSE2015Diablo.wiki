@@ -1,4 +1,4 @@
-GameLevel.java
+The GameLevel class includes methods for pathfinding and map generation. 
 
 ## getPath(){}
 Finds a path from a to b and returns it. 
