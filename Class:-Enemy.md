@@ -1,4 +1,4 @@
-Enemy.java extends Character
+Extends the character class. Involves actions specific to enemies. 
 
 ## roam(){}
 Choose a random location within the enemy's roam area and move there. 
