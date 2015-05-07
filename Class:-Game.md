@@ -1,4 +1,7 @@
-Game.java
+The Game class includes the main, update and render methods. It also includes to methods used for interacting with the game.  
+
+## main(){}
+Initializes the AppGameContainer. 
 
 ## init(){}
 Initializes: 
@@ -23,9 +26,6 @@ Adds buttons and images to main menu, and sets menu_Id = 0, which means the rend
 
 ## goToGame(){}
 Adds buttons (inventory, map, menu) and sets menu_Id = 2, which means that the player is in game. 
-
-## main(){}
-Initializes the AppGameContainer. 
 
 ## mouseMoved(){}
 Saves the position of the mouse. 
