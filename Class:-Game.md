@@ -6,13 +6,11 @@ Initializes the AppGameContainer.
 ## init(){}
 Initializes: 
 windowWidth, windowHeight, player, terrainTypes (as 1s and 0s. 0s are walkable, 1s are not.), buttons and images for GUI, GameLevels. 
-Includes out-commented code for testing the random item generation. 
 Calls goToMainMenu()
 
 ## update(){}
 Runs through gameObjects<>, cause enemies to "roam", or sets the "dying" and "dead" state. 
-Toggles what animation should run. 
-If all enemies are dead, calls changeMap()
+If all enemies are dead, calls completeLevel()
 
 ## render(){}
 Checks if the user is in the main menu or in game.
@@ -43,4 +41,4 @@ i : open inventory
 esc : go to menu
 
 ## changeMap(){}
-This method creates a new GameLevel (on top of the old one), adds the player the new level (center position rounded down) and creates enemies, with the createEnemies() method. 
+This method creates a new GameLevel (instead of the old one), adds the player to the new level (center position rounded down) and creates enemies, with the createEnemies() method. 
