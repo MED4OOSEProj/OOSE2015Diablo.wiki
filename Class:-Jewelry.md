@@ -1,4 +1,4 @@
-Jewelry.java extends Item
+The Jewelry class calls generateJewelry upon creation. 
 
 ## generateJewelry(){}
 Generates jewelry objects with random stat increases and decreases for the player. 
