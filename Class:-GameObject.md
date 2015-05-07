@@ -1,4 +1,4 @@
-GameObject.java
+The GameObject class sets the default animation and has a method that compares items for sorting. 
 
 ## getCurrentAnimation(){}
 Returns sprite_idle animation. 
