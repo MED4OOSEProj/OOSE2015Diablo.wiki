@@ -1,4 +1,4 @@
-Character.java
+The Character class holds the actions available to enemies and the player. These include dying, attacking, pathfinding and moving. 
 
 ## kill(){}
 Kills a character, leaving an immovable object in its place. 
