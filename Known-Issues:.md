@@ -1,4 +1,5 @@
-# Known Issues
+EDITED: Change to fixed issues and then describe some of the issues we faced. Add these to the issue list. 
+# Solved Issues
 
 ## Enemies stuck
 Enemies sometimes "roam" halfway into the same square getting stuck. We have implemented so they will move away from each other, as long as the player is not standing nearby. 
