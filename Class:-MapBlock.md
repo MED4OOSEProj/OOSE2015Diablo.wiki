@@ -1,4 +1,4 @@
-MapBlock.java
+The MapBlock class is used to recursively fill in a 2d array that can be used for the tilebased map. 
 
 ## generateMapBlock(){}
 Makes blocks of 3x3 size with 1, 2, 3 or 4 openings. 
