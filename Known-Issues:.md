@@ -11,3 +11,6 @@ We save all the images for every character instead of referencing the same image
 
 ## Switched X and Y 
 gridTerrain_IDs (in GameLevel) is made with y,x instead of x,y. Because it happened early and would require so much change in the code when we noticed it, we instead decided to make any further code use y,x as well. 
+
+## Attack in wrong direction
+Sometimes the enemies don't turn before attacking. They will still deal damage, but it will look awkward.
