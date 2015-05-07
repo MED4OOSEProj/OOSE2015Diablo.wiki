@@ -1,17 +1,8 @@
-EDITED: Change to fixed issues and then describe some of the issues we faced. Add these to the issue list. 
 # Solved Issues
 
-## Enemies stuck
-Enemies sometimes "roam" halfway into the same square getting stuck. We have implemented so they will move away from each other, as long as the player is not standing nearby. 
-This is not a perfect solution, but the player could originally not interact with them once they got stuck, but this stops the player from being stuck in a level. 
+## Corpses on top of each other flicker
 
 
-## Ineffective way of saving the images
-We save all the images for every character instead of referencing the same images. This of course takes up a lot more space than necessary. 
-
-
-## Switched X and Y 
-gridTerrain_IDs (in GameLevel) is made with y,x instead of x,y. Because it happened early and would require so much change in the code when we noticed it, we instead decided to make any further code use y,x as well. 
-
-## Attack in wrong direction
-Sometimes the enemies don't turn before attacking. They will still deal damage, but it will look awkward.
+## Enemy and player spawning on wall tiles
+Because we switched x and y, characters sometimes spawned on wall tiles. The player was set to always spawn in the center of the first block (which is always an open tile with one or more exits). 
+The enemies were set to spawn only in open tiles.  
